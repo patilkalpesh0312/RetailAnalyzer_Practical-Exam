@@ -229,6 +229,6 @@ Python Developer | Data Analysis Learner
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=2500&pause=700&color=00C853&center=true&vCenter=true&width=650&lines=Thank+You+for+Visiting!;Happy+Coding!;Keep+Learning+Keep+Growing!+🚀" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=25&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=900&lines=🛒+Retail+Sales+Data+Analyzer;Thank+You+for+Visiting!;Data+Analysis+Made+Simple+with+Python!;Keep+Learning+%7C+Keep+Building+%7C+Keep+Growing!;See+You+in+the+Next+Project!+🚀" alt="Typing SVG" />
 
 </div>
